@@ -1,4 +1,4 @@
-git status# Formation React Native Dawan
+Formation React Native Dawan
 
 Ce dépôt rassemble les travaux pratiques réalisés pendant la formation React
 Native.
